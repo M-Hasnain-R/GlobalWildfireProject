@@ -242,4 +242,4 @@ NASA FIRMS for providing publicly accessible satellite-based fire detection data
 
 **Project:** Global Wildfire Monitoring & Analysis  
 **Course:** Programming for AI  
-**Institution:** University of Engineering and Technology, Lahore
+**Institution:** University of Engineering and Technology, Lahore   
