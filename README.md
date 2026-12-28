@@ -228,6 +228,7 @@ These are project-defined analytical categories, not official NASA fire-severity
 ## 👥 Team Members
 
 **Group Project — Programming for AI, 3rd Semester**
+Group Name : "SyNtaX_ErRor"
 
 - Member 1: [Muhammad Hasnain Raza (2025-AI-417)]
 - Member 2: [Urooj Iftikhar (2025-AI-386)]
