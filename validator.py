@@ -59,3 +59,4 @@ def validate_records(
     )
 
     return valid_df, rejected_df
+
