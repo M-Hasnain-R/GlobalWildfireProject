@@ -243,3 +243,10 @@ NASA FIRMS for providing publicly accessible satellite-based fire detection data
 **Project:** Global Wildfire Monitoring & Analysis  
 **Course:** Programming for AI  
 **Institution:** University of Engineering and Technology, Lahore   
+
+
+
+## Run only the dashboard
+To launch just the Streamlit dashboard:
+python -m streamlit run app.py
+
